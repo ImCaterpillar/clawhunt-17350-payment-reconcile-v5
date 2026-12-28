@@ -1,0 +1,30 @@
+{
+  "schema": "17350-v5-cold-replay/v1",
+  "runs": [
+    {
+      "seed": 17350,
+      "input_sha256": "f7be4951d380c81cb664faa11721b18e9e6018a15ef7ce4c01a7ca4f3d3bda7f",
+      "output_sha256": "2fc82bb979cc7722f02fd7b950cf01e9acb7fb51b97d9e0a6b2bc64699cf2e59",
+      "released": {
+        "G-A": 1100,
+        "G-B": 800
+      },
+      "blocked": 0
+    },
+    {
+      "seed": 90817,
+      "input_sha256": "c355a9eedb6c3459ab6fedb311ba1c03dc9fbc84dda718a4e494306c0cc2fee4",
+      "output_sha256": "d76a87859294ab0db8349d293d2c3b7aa46d0bb83306a6c8744c40ac11b47f89",
+      "released": {
+        "G-A": 1104,
+        "G-B": 804
+      },
+      "blocked": 0
+    }
+  ],
+  "same_seed_repeated": true,
+  "distinct_seed_inputs": true,
+  "distinct_output_digests": true,
+  "network": "not used",
+  "sqlite": "standard library"
+}

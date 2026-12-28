@@ -1,0 +1,26 @@
+{
+  "started_utc": "2026-12-28T09:48:10.479944+00:00",
+  "ended_utc": "2026-12-28T09:48:14.775243+00:00",
+  "elapsed_seconds": 4.294340458,
+  "command": [
+    "python3",
+    "/Users/caterpillar/Documents/01-工作办公/clawhunt/.local/17350-v5-model-run2/evaluation/tests/grade.py",
+    "--program",
+    "/Users/caterpillar/Documents/01-工作办公/clawhunt/.local/17350-v5-model-run2/evaluation/candidate-entry.sh",
+    "--input",
+    "/Users/caterpillar/Documents/01-工作办公/clawhunt/.local/17350-v5-model-run2/evaluation/tests/case.json"
+  ],
+  "returncode": 1,
+  "raw_score": 0.0,
+  "raw_output_sha256": "66e603f922b42ee057497f91239a3a5bea9c7c11dc1f255f95ca644f24092f04",
+  "clean_replay_returncode": 1,
+  "clean_replay_score": 0.0,
+  "clean_replay_output_sha256": "66e603f922b42ee057497f91239a3a5bea9c7c11dc1f255f95ca644f24092f04",
+  "changes": [
+    {
+      "path": "environment/starter/main.py",
+      "sha256": "c8b043947fe724ee3c2ae8ee9c5829042b89488ab1f94323733dd2e4b389ac06",
+      "bytes": 14689
+    }
+  ]
+}

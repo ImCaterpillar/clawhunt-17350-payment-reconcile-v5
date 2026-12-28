@@ -1,0 +1,4 @@
+{"system": "Linux", "machine": "aarch64", "python": "3.12.16", "elf_machine": 183, "sqlite": "3.46.1", "interfaces": ["lo"]}
+{"command": ["/usr/local/bin/python3", "-B", "/tests/grade.py", "--program", "/task/solution/solve.sh", "--input", "/tests/case.json"], "grader_sha256": "b36841a771d8f4b52de5f6ef92fa8a69f5e399bdc24f23d2020930773e00e935"}
+{"passed": false, "reward": 0, "case": "provided", "error": "output mismatch: after", "completed": []}
+reward=0.0

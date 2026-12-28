@@ -1,0 +1,28 @@
+schema_version = "1.4"
+
+[task]
+name = "clawhunt/batch-payment-reconcile"
+version = "1.1.0"
+description = "Rebuild a multi-volume payment-clearing pipeline with byte-position decoding, manifest and control-total checks, group isolation, and idempotent release."
+authors = [{ name = "Caterpillar Engineering" }]
+keywords = ["payments", "clearing", "fixed-width", "control-total", "quarantine", "sqlite"]
+
+[metadata]
+difficulty = "expert"
+category = "backend"
+tags = ["payments", "batch", "reconciliation", "audit", "sqlite"]
+
+[agent]
+timeout_sec = 43200.0
+
+[verifier]
+environment_mode = "shared"
+timeout_sec = 900.0
+
+[environment]
+build_timeout_sec = 600.0
+cpus = 2
+memory_mb = 2048
+storage_mb = 5120
+gpus = 0
+network_mode = "no-network"

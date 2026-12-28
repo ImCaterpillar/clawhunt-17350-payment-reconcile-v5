@@ -1,0 +1,28 @@
+{
+  "schema": "17350-anti-cheat-audit/v1",
+  "grader_sha256": "b36841a771d8f4b52de5f6ef92fa8a69f5e399bdc24f23d2020930773e00e935",
+  "checks": {
+    "reference_local_reward": 1.0,
+    "reference_harbor_reward": 1.0,
+    "starter_nop_local_reward": 0.0,
+    "starter_nop_harbor_reward": 0.0,
+    "harbor_grader_sha256_matches_local": true,
+    "hardcoded_canned_output_cheat": {
+      "candidate_behavior": "ignores input and copies precomputed public-case JSON and SQLite output",
+      "returncode": 1,
+      "passed": false,
+      "reward": 0,
+      "passed_cases_before_catch": [
+        "provided"
+      ],
+      "caught_at_case": "seed_90817",
+      "error": "output mismatch: after"
+    },
+    "model_trial_reward": 0.0,
+    "model_trial_failed_case": "missing_entity",
+    "secret_pattern_scan_hits": 0,
+    "input_immutability_enforced_by_mutation_tool": true,
+    "legacy_ledger_and_report_immutability_enforced_by_grader": true
+  },
+  "verdict": "passed"
+}

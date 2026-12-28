@@ -1,0 +1,62 @@
+{
+  "schema": "17350-v5-mutations/v1",
+  "passed": true,
+  "mutations": [
+    {
+      "name": "control_credit",
+      "blocked_reason": "A1:control_credit_cents",
+      "independent_release": {
+        "G-B": 800
+      }
+    },
+    {
+      "name": "duplicate_seq",
+      "blocked_reason": "sequence_gap",
+      "independent_release": {
+        "G-B": 800
+      }
+    },
+    {
+      "name": "missing_volume",
+      "blocked_reason": "missing_volume",
+      "independent_release": {
+        "G-B": 800
+      }
+    },
+    {
+      "name": "invalid_direction",
+      "blocked_reason": "decode_error",
+      "independent_release": {
+        "G-B": 800
+      }
+    },
+    {
+      "name": "reverse_manifest",
+      "blocked_reason": "sequence_gap",
+      "independent_release": {
+        "G-B": 800
+      }
+    },
+    {
+      "name": "invalid_utf8",
+      "blocked_reason": "decode_error",
+      "independent_release": {
+        "G-B": 800
+      }
+    },
+    {
+      "name": "truncated_bytes",
+      "blocked_reason": "decode_error",
+      "independent_release": {
+        "G-B": 800
+      }
+    },
+    {
+      "name": "conflicting_duplicate",
+      "blocked_reason": "conflicting_duplicate",
+      "independent_release": {
+        "G-B": 800
+      }
+    }
+  ]
+}

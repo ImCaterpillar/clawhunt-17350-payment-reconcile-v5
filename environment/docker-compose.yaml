@@ -1,0 +1,16 @@
+services:
+  main:
+    image: ${MAIN_IMAGE_NAME:-clawhunt-17350-arm64:1.1}
+    platform: linux/arm64
+    pull_policy: never
+    build:
+      context: .
+      dockerfile: Dockerfile
+      network: none
+      pull: false
+      no_cache: true
+    network_mode: none
+    working_dir: /task
+    command: ["sleep", "infinity"]
+    labels:
+      org.clawhunt.payment.task: "17350"

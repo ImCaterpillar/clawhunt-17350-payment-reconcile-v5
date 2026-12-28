@@ -1,0 +1,3 @@
+Building Docker image harbor-prebuilt:harbor-docker-egress-control-sidecar--7b9d008f883e21d9 from D:\clawhunt-work\harbor-venv\Lib\site-packages\harbor\environments\docker\harbor-docker-egress-control-sidecar using D:\clawhunt-work\harbor-venv\Lib\site-packages\harbor\environments\docker\harbor-docker-egress-control-sidecar\Dockerfile at 2026-12-28 11:26:02.462300+00:00
+Agent 'oracle' exposes no native web search or fetch tools for Harbor to disable; continuing. Sandbox network policy still applies.
+Collecting main service artifacts

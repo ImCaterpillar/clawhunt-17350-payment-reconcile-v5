@@ -1,0 +1,10 @@
+{
+  "schema":"17350-checkpoints/v1",
+  "checkpoints":[
+    {"id":"C1","node":"M1","command":"decode a Chinese merchant row from raw bytes","expected":"merchant=甲户 and amount field remains 400"},
+    {"id":"C2","node":"M2","command":"change A1 credit control from 400 to 401","expected":"G-A is blocked with a control failure"},
+    {"id":"C3","node":"M3","command":"remove A2 from after_volume_ids and alter sequence","expected":"G-A is blocked, no partial release"},
+    {"id":"C4","node":"M4","command":"append conflicting duplicate A1","expected":"only G-A is quarantined and G-B remains released"},
+    {"id":"C5","node":"M5","command":"replay complete A1+A2 twice","expected":"G-A releases 1100 once, adjustment is -200, report hash unchanged"}
+  ]
+}

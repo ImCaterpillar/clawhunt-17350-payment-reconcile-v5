@@ -1,0 +1,30 @@
+{
+  "harbor_version": "0.28.0",
+  "harbor_cli_path": "D:\\clawhunt-work\\harbor-venv\\Scripts\\harbor.exe",
+  "task_checksum": "33a1e6f64edda5375409aee14babdacf4b4903963c0aa3ae59736249b6c5a9dd",
+  "network_policy": "no-network enforced (interfaces=['lo'])",
+  "oracle": {
+    "agent": "oracle",
+    "reward": 1.0,
+    "started_at_utc": "2026-12-28T11:26:00.506751Z",
+    "finished_at_utc": "2026-12-28T11:31:36.068850Z",
+    "environment_setup_seconds": 33.72,
+    "agent_execution_seconds": 3.65,
+    "verifier_seconds": 293.58,
+    "wall_elapsed_seconds": 349.26,
+    "trial_dir": "D:\\clawhunt-work\\orders\\17350\\harbor-runs-final\\oracle\\2026-12-28__19-25-57\\pkg__rBpAQ7H",
+    "evidence_dir": "evidence/harbor-receipts/oracle/"
+  },
+  "nop": {
+    "agent": "nop",
+    "reward": 0.0,
+    "started_at_utc": "2026-12-28T11:31:51.328413Z",
+    "finished_at_utc": "2026-12-28T11:32:58.111059Z",
+    "environment_setup_seconds": 25.78,
+    "agent_execution_seconds": 0.003,
+    "verifier_seconds": 30.32,
+    "wall_elapsed_seconds": 86.19,
+    "trial_dir": "D:\\clawhunt-work\\orders\\17350\\harbor-runs-final\\nop\\2026-12-28__19-31-47\\pkg__Ln8u2gv",
+    "evidence_dir": "evidence/harbor-receipts/nop/"
+  }
+}

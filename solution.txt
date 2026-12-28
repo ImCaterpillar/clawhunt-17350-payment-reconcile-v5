@@ -1,0 +1,32 @@
+# 17350 本地交付说明
+
+## 交付对象
+
+- 工单 17350，版本 `17350-payment-batch-reconcile-v5`
+- 数据为合成、脱敏教学数据，不含生产支付流水、有效凭据或个人隐私
+- `order-17350.zip` 为最终本地包，`FINAL_MANIFEST.json` 为逐文件字节清单
+
+## 实现与判分
+
+- 参考解按 UTF-8 字节宽度解析固定宽度记录
+- 核对清单版本、卷号、顺序、控制总数、借方、贷方和余额链
+- 缺卷、顺序错误、版本错误、控制异常、字节异常和同卷号异文只阻断受影响组
+- 保留旧报表、原始卷和既有凭证。补卷和升版在同一 SQLite 中幂等落库
+- 独立判分器从原始输入重新推导结果，检查五张 SQLite 表，不把空数据库当作通过
+- 第二种子 90817 的业务金额与公开种子不同，两个输出摘要也不同
+
+## 已实测命令
+
+```text
+python3 run_tests.py
+CANDIDATE="$PWD/solution/solve.sh" REWARD_DIR="$PWD/evidence/local-verifier" bash tests/test.sh
+python3 tools/check.py
+python3 tools/mutate.py
+python3 tools/replay.py
+```
+
+上述命令在本地已通过。`tests/grade.py` 共 45 项，包含坏方向、坏 UTF-8、截断、宽度、控制值、乱序、重复卷、依赖、补卷和升版。无参数运行 `tests/test.sh` 会检查故意有缺陷的 starter，预期 `reward=0.0`。
+
+## 真实试做与运行边界
+
+GPT 试做的正式 grader 结果按实际回执记录为 `0.0`，失败原因和必要元数据保留，未把模型结果写成通过。模型内部对话和原始内部轨迹不纳入 ZIP。Harbor reward 只以 Harbor 实际容器回执为准，不能用本地参考解 reward 代替。当前没有 Harbor 通过回执，Windows Docker/WSL daemon 在本轮不可用，状态保持 HOLD。GPT-6.3 Astra 试做正式 grader 为 0.0，失败为 `missing_entity` 的 after 输出不匹配，证据见 `evidence/model-v5-grader-result.json`。当前目录只写本地，未提交平台。

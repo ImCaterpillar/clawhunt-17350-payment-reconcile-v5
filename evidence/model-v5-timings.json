@@ -1,0 +1,26 @@
+[
+  {
+    "utc": "2026-12-28T09:41:24.212435Z",
+    "elapsed_ms": 983.306,
+    "type": "thread.started",
+    "item_type": null
+  },
+  {
+    "utc": "2026-12-28T09:41:26.609212Z",
+    "elapsed_ms": 3380.098,
+    "type": "turn.started",
+    "item_type": null
+  },
+  {
+    "utc": "2026-12-28T09:45:44.300105Z",
+    "elapsed_ms": 261072.535,
+    "type": "item.completed",
+    "item_type": "agent_message"
+  },
+  {
+    "utc": "2026-12-28T09:45:45.426721Z",
+    "elapsed_ms": 262197.149,
+    "type": "turn.completed",
+    "item_type": null
+  }
+]

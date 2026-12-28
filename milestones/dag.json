@@ -1,0 +1,11 @@
+{
+  "schema":"17350-dag/v1",
+  "nodes":[
+    {"id":"M1","name":"decode_fixed_width_bytes","inputs":["raw_hex","record_width"],"check":"UTF-8 byte offsets decode without character slicing"},
+    {"id":"M2","name":"validate_volume_controls","inputs":["M1","control"],"check":"count, credit, debit, opening and closing match"},
+    {"id":"M3","name":"rebuild_group_chain","inputs":["M1","manifest"],"check":"version, sequence, cross-volume balance and completeness"},
+    {"id":"M4","name":"quarantine_and_isolate","inputs":["M2","M3"],"check":"bad group blocked, independent group can release, conflict duplicate rejected"},
+    {"id":"M5","name":"publish_and_reconcile","inputs":["M4"],"check":"atomic release, no duplicate payout, delta and old report preserved"}
+  ],
+  "edges":[["M1","M2"],["M1","M3"],["M2","M4"],["M3","M4"],["M4","M5"]]
+}
